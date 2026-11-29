@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=8">
   <script>
     document.documentElement.classList.add("js");
     /* preloader safety net that does not wait for CDN scripts */
@@ -104,7 +104,7 @@
 <!-- ============ MOBILE MENU ============ -->
 <div class="mmenu" id="mobile-menu" aria-hidden="true" data-mmenu>
   <div class="mmenu__bg"></div>
-  <div class="mmenu__panel">
+  <div class="mmenu__panel" data-lenis-prevent>
     <div class="mmenu__top">
       <span class="mmenu__label">Меню</span>
       <button class="mmenu__close" type="button" aria-label="Закрити меню" data-mmenu-close>
@@ -612,26 +612,26 @@
 <!-- ============ MODALS ============ -->
 <div class="modal" id="modal-club" role="dialog" aria-modal="true" aria-labelledby="club-title" aria-hidden="true" data-modal="club">
   <div class="modal__backdrop" data-modal-close></div>
-  <div class="modal__dialog modal__dialog--club">
+  <div class="modal__dialog modal__dialog--club" data-lenis-prevent>
     <button class="modal__close" type="button" aria-label="Закрити" data-modal-close><svg><use href="#i-close"/></svg></button>
     <div class="club">
       <div class="club__media"><img src="assets/img/art-11.webp" alt="" loading="lazy"></div>
       <div class="club__content">
         <span class="eyebrow">Клуб для батьків</span>
         <h3 class="club__title" id="club-title">Простір підтримки для батьків</h3>
-        <p>Коли дитина стикається з РХП, батьки часто залишаються сам на сам із тривогою, провиною та безліччю питань. Клуб — це закритий Telegram-канал, де ви отримуєте знання, підтримку та відповіді від фахівця.</p>
+        <p>Закритий Telegram-канал для батьків, чиї діти зіткнулися з РХП. Знання, підтримка й відповіді фахівця без прив’язки до розкладу.</p>
         <ul class="club__list">
-          <li><strong>Щотижневі прямі ефіри</strong><span>Харчування, емоції, конфлікти за столом, повернення симптомів, взаємодія з лікарями.</span></li>
-          <li><strong>Розбір реальних кейсів</strong><span>Анонімно, з повагою до кожної родини — що працює, а що шкодить.</span></li>
-          <li><strong>Ваші питання</strong><span>Ставте питання в будь-який час — відповіді в ефірах та дописах.</span></li>
-          <li><strong>Архів ефірів</strong><span>Доступ до всіх минулих записів одразу після вступу.</span></li>
+          <li>Щотижневі прямі ефіри</li>
+          <li>Розбір реальних кейсів</li>
+          <li>Відповіді на ваші питання</li>
+          <li>Архів усіх ефірів</li>
         </ul>
-        <div class="club__how glass">
+        <div class="club__how">
           <span class="club__how-title">Як долучитися</span>
           <ol>
-            <li>Перейдіть до Telegram-бота</li>
-            <li>Оберіть та оплатіть абонемент</li>
-            <li>Отримайте посилання на закритий канал</li>
+            <li>Відкрийте бота</li>
+            <li>Оплатіть абонемент</li>
+            <li>Отримайте доступ</li>
           </ol>
         </div>
         <a href="https://t.me/odna_odniy_club_bot" target="_blank" rel="noopener" class="btn btn--primary btn--block"><svg class="btn__icon btn__icon--lead"><use href="#i-telegram"/></svg><span>Перейти до Telegram-бота</span></a>
@@ -642,7 +642,7 @@
 
 <div class="modal" id="modal-video" role="dialog" aria-modal="true" aria-label="Відео вебінару" aria-hidden="true" data-modal="video">
   <div class="modal__backdrop" data-modal-close></div>
-  <div class="modal__dialog modal__dialog--video">
+  <div class="modal__dialog modal__dialog--video" data-lenis-prevent>
     <button class="modal__close modal__close--float" type="button" aria-label="Закрити" data-modal-close><svg><use href="#i-close"/></svg></button>
     <div class="video-frame" data-video-frame></div>
   </div>
@@ -650,7 +650,7 @@
 
 <div class="modal" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-title" aria-hidden="true" data-modal="privacy">
   <div class="modal__backdrop" data-modal-close></div>
-  <div class="modal__dialog">
+  <div class="modal__dialog" data-lenis-prevent>
     <button class="modal__close" type="button" aria-label="Закрити" data-modal-close><svg><use href="#i-close"/></svg></button>
     <div class="prose">
       <h3 id="privacy-title">Політика конфіденційності</h3>
@@ -663,6 +663,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="js/main.js?v=3" defer></script>
+<script src="js/main.js?v=4" defer></script>
 </body>
 </html>
